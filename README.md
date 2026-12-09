@@ -1,4 +1,4 @@
-# ⚡ Two-Stage-Miller-CMOS-OpAmp-LTspice
+# ⚡ Two-Stage-Miller-CMOS-OpAmp-LTspice ⚡
 
 > **LTspice-based design, simulation, and frequency-compensation optimization of a Two-Stage Miller CMOS Operational Amplifier ($C_c = 2\text{ pF}$, $C_L = 10\text{ pF}$, $R_z = 7.5\text{ k}\Omega$), covering DC operating point, AC gain and bandwidth, transient response, CMRR, PSRR, slew rate, 1% settling time, THD, and nulling-resistor stability optimization.**
 
