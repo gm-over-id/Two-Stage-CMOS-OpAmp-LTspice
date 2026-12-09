@@ -25,8 +25,8 @@
 12. [Positive Supply Disturbance Response](#12-positive-supply-disturbance-response)
 13. [Negative-Supply / Lower-Return Disturbance Response](#13-negative-supply--lower-return-disturbance-response)
 14. [Slew-Rate Analysis](#14-slew-rate-analysis)
-15. [Settling-Time Analysis (Before vs. After $R_z$)](#15-settling-time-analysis-before-vs-after-r_z)
-16. [Miller Compensation & Nulling-Resistor Optimization ($R_z = 7.5\text{ k}\Omega$)](#16-miller-compensation--nulling-resistor-optimization-r_z--75text-komega)
+15. [Settling-Time Analysis (Before vs. After Rz)](#15-settling-time-analysis-before-vs-after-r_z)
+16. [Miller Compensation & Nulling-Resistor Optimization (Rz = 7.5 kΩ)](#16-miller-compensation--nulling-resistor-optimization-r_z--75text-komega)
 17. [Consolidated Performance Summary](#17-consolidated-performance-summary)
 18. [Repository Contents](#18-repository-contents)
 19. [Limitations and Future Scope](#19-limitations-and-future-scope)
@@ -424,7 +424,7 @@ $$\text{SR}_{\text{theo}}^+ = \frac{I_{SS}}{C_c} = \frac{39.4765\ \mu\text{A}}{2
 
 For the $0.4\text{ V}$ rising step ($0.70\text{ V} \rightarrow 1.10\text{ V}$), the 1% error band starts at $1.096\text{ V}$:
 
-| Condition | Cursor 1 | Cursor 2 | 1% Settling Time ($t_{s,1\%}$) |
+| Condition | Cursor 1 | Cursor 2 | 1% Settling Time (t<sub>s,1%</sub>) |
 | :--- | :---: | :---: | :---: |
 | **Before Optimization ($R_z = 0$)** | $1.0000\ \mu\text{s}$, $699.92\text{ mV}$ | $1.1301088\ \mu\text{s}$, $1.0962052\text{ V}$ | $130.1088\text{ ns}$ (with ringing) |
 | **After Optimization ($R_z = 7.5\text{ k}\Omega$)** | $1.0001623\ \mu\text{s}$, $701.77323\text{ mV}$ | $1.056601\ \mu\text{s}$, $1.0960316\text{ V}$ | $56.4387\text{ ns}$ ($0\%$ overshoot) |
@@ -470,7 +470,7 @@ $$\text{PM}_{\text{opt}} = 180^\circ + (-88.988127^\circ) \implies \text{PM}_{\t
 | Gain-referenced $\text{PSRR}^+$ ($1\text{ Hz}$) | $91.0178\text{ dB}$ | $91.0178\text{ dB}$ |
 | Gain-referenced $\text{PSRR}^-$ ($1\text{ Hz}$) | $132.1599\text{ dB}$ | $132.1599\text{ dB}$ |
 | Rising / Falling slew rate ($SR^+$ / $SR^-$) | $+15.88\text{ V/}\mu\text{s}$ / $-5.87\text{ V/}\mu\text{s}$ | $+15.88\text{ V/}\mu\text{s}$ / $-5.87\text{ V/}\mu\text{s}$ |
-| 1% settling time ($t_{s,1\%}$) | $130.11\text{ ns}$ (with ringing) | $56.44\text{ ns}$ ($0\%$ rising overshoot) |
+| 1% Settling Time (t<sub>s,1%</sub>) | $130.11\text{ ns}$ (with ringing) | $56.44\text{ ns}$ ($0\%$ rising overshoot) |
 | Total Harmonic Distortion ($100\text{ kHz}$, $0.8\text{ V}_{pp}$) | $0.116013\%$ | $0.116013\%$ |
 
 ---
@@ -525,9 +525,9 @@ The present Level-1 work establishes a verified circuit-level baseline and can b
 
 | Document | Format | Location |
 | :--- | :---: | :--- |
-| **Detailed Design Calculations** | TEX / PDF | `06_Project_Report/Two_Stage_CMOS_OpAmp_Design_Calculations.tex` |
-| **IEEE-Style Technical Report** | HTML / PDF | `06_Project_Report/Two_Stage_CMOS_OpAmp_IEEE_Report_Final.html` |
-| **THD & Fourier Analysis Log** | PDF | `04_Transient/Two-Stage CMOS Op-Amp – THD & Fourier Analysis.pdf` |
+| **Detailed Design Calculations** | PDF | `06_Project_Report/Two_Stage_CMOS_OpAmp_Design_Calculations.tex` |
+| **IEEE-Style Technical Report** | PDF | `06_Project_Report/Two_Stage_CMOS_OpAmp_IEEE_Report_Final.html` |
+| **Project Presentation Slides** | PPTX | `06_Project_Report/Two_Stage_CMOS_OpAmp_Presentation.pptx` |
 
 ---
 
