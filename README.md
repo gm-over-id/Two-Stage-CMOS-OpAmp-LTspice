@@ -525,7 +525,7 @@ The present Level-1 work establishes a verified circuit-level baseline and can b
 
 | Document | Format | Link |
 | :--- | :---: | :--- |
-| **Detailed Design Calculations** | PDF | [View / Download Calculations](06_Project_Report/Two_Stage_CMOS_OpAmp_Design_Calculations.pdf) |
+| **Detailed Design Calculations** | PDF | [View / Download Calculations](06_Project_Report/Detailed%20Design%20Calculations%20Two-Stage%20Miller%20CMOS%20Op-Amp.pdf) |
 | **IEEE-Style Technical Report** | PDF | [View / Download Report](06_Project_Report/Two_Stage_CMOS_OpAmp_Bold_Points_Final.pdf) |
 | **Project Presentation Slides** | PPTX | [Download Presentation](06_Project_Report/TwoStage_CMOS_OpAmp_Presentation.pptx) |
 
